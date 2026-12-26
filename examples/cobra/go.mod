@@ -3,7 +3,7 @@ module github.com/zbiljic/zuki-go/examples/cobra
 go 1.26.0
 
 require (
-	github.com/go-toho/contrib v0.0.0-20261213013111-c17ec69af656
+	github.com/go-toho/contrib v0.0.0-20261223124845-e421a61f7f6d
 	github.com/go-toho/toho v0.0.0-20261113041555-454e5d61bd93
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
@@ -13,7 +13,7 @@ require (
 
 require (
 	github.com/fsnotify/fsnotify v1.9.0 // indirect
-	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
+	github.com/go-viper/mapstructure/v2 v2.6.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/pelletier/go-toml/v2 v2.2.4 // indirect
 	github.com/sagikazarmark/locafero v0.11.0 // indirect
