@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/go-toho/contrib v0.0.0-20261223124845-e421a61f7f6d
-	github.com/go-toho/toho v0.0.0-20261113041555-454e5d61bd93
+	github.com/go-toho/toho v0.0.0-20261227185347-1aa6c0d34bb8
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/zbiljic/zuki-go v0.0.0
